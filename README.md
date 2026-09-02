@@ -1,3 +1,4 @@
+![logo](https://github.com/Aijaz-SDeveloper/Aijaz-Ali/blob/main/Desktop-App-Dev2.jpg?raw=true)
 <h1 align="center">Hi 👋, I'm Aijaz Ali</h1>
 <h3 align="center">Web & Desktop Application Developer, APIs Developer & DB Architect</h3>
 
